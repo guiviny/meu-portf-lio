@@ -1,6 +1,7 @@
 # Portfólio — Guilherme Vinícius
 
 Portfólio pessoal de desenvolvedor com uma identidade visual original de fantasia subterrânea em pixel art. O projeto combina uma atmosfera gamer e sombria com navegação clara, boa legibilidade e apresentação profissional.
+<img width="1916" height="966" alt="image" src="https://github.com/user-attachments/assets/2325f0bf-d37c-4484-9cd4-5d568be2a594" />
 
 ![Prévia da arte principal do portfólio](public/art/hero-wanderer.webp)
 
